@@ -21,7 +21,7 @@ coroutines = "1.11.0"
 
 # Dependency Injection
 koin = "4.2.2"
-koin-compiler = "1.2.3"
+koin-compiler = "1.2.4"
 compose-compiler = "1.13.0"
 
 ktorfit = "2.7.5"
