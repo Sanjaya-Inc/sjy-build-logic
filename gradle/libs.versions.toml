@@ -31,7 +31,7 @@ app-startup = "1.2.0"
 okhttp = "5.5.1"
 ktor = "3.6.3"
 chucker = "4.4.0"
-axer = "1.2.12"
+axer = "2.0.0"
 
 # Firebase & Stripe (from essentials)
 firebase-bom = "35.3.0"
