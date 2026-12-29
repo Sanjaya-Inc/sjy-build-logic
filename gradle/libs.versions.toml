@@ -31,7 +31,7 @@ app-startup = "1.2.0"
 okhttp = "5.5.1"
 ktor = "3.6.3"
 chucker = "4.4.0"
-axer = "2.0.0"
+axer = "1.2.12"
 
 # Firebase & Stripe (from essentials)
 firebase-bom = "35.3.0"
@@ -52,7 +52,7 @@ compose-icon = "1.7.8"
 compose-detekt = "0.7.0"
 material3 = "1.4.0"
 compose-destination = "2.3.0"
-coil = "3.7.0"
+coil = "3.6.3"
 accompanist = "0.37.3"
 
 junit4 = "4.13.2"
