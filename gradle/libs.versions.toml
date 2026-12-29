@@ -24,7 +24,7 @@ koin = "4.2.2"
 koin-compiler = "1.2.4"
 compose-compiler = "1.13.0"
 
-ktorfit = "2.7.5"
+ktorfit = "2.7.6"
 mmkv = "2.5.0"
 store5 = "5.1.0-beta01"
 app-startup = "1.2.0"
